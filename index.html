@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>西門露台三房｜有富正旺 8F｜開價 3,640 萬含車位</title>
+<meta name="description" content="在西門市中心，家裡就有一片大露台。有富正旺 8F，三房兩廳兩衛，主建物 21.28 坪，開價 3,640 萬含 B4 坡道平面車位。">
+<!-- Open Graph：分享到 LINE / FB 時的預覽 -->
+<meta property="og:title" content="西門露台三房｜在西門，家裡也有一片大露台">
+<meta property="og:description" content="三房兩廳兩衛＋大露台，開價 3,640 萬含 B4 坡道平面車位。">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+
+<!-- 字體：全站只用 Noto Sans TC -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  /* ========= Tailwind 自訂色彩與字體（要改主題色就改這裡） ========= */
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          mint:  { DEFAULT: '#10b981', deep: '#059669', soft: '#ecfdf5' },
+          teal2: '#06b6d4',
+          lav:   '#818cf8',
+          ink:   { DEFAULT: '#0f172a', soft: '#475569' },
+          mist:  '#f8fafc'
+        },
+        fontFamily: { sans: ['"Noto Sans TC"', 'system-ui', 'sans-serif'] }
+      }
+    }
+  }
+</script>
+
+<style>
+  /* ================= 基礎 ================= */
+  :root{
+    --brand: linear-gradient(120deg,#10b981 0%,#06b6d4 55%,#818cf8 100%);
+    --line: rgba(15,23,42,.08);
+    --ease: cubic-bezier(.22,1,.36,1);
+  }
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{font-family:"Noto Sans TC",system-ui,sans-serif;color:#0f172a;background:#fff;-webkit-font-smoothing:antialiased}
+  ::selection{background:#10b98133}
+  :focus-visible{outline:2px solid #10b981;outline-offset:3px;border-radius:10px}
+
+  /* 英文小標 */
+  .eyebrow{font-weight:500;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:#10b981;display:inline-flex;align-items:center;gap:.75rem}
+  .eyebrow::before{content:"";width:28px;height:1px;background:var(--brand)}
+  /* 區塊大標 */
+  .h-section{font-weight:300;letter-spacing:.04em;line-height:1.3}
+  /* 漸層底線 */
+  .underline-brand{position:relative;display:inline-block}
+  .underline-brand::after{content:"";position:absolute;left:0;right:0;bottom:-.35em;height:2px;border-radius:2px;background:var(--brand);opacity:.7}
+
+  /* ================= 玻璃卡片 + 漸層邊框 ================= */
+  .glass{
+    background:rgba(255,255,255,.72);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    border:1px solid var(--line);
+    box-shadow:0 10px 40px -12px rgba(15,23,42,.12);
+  }
+  /* 卡片：hover 上浮 + 邊框亮成品牌漸層 + 柔和光暈 */
+  .card{
+    position:relative;border-radius:1.5rem;
+    background:linear-gradient(rgba(255,255,255,.78),rgba(255,255,255,.78)) padding-box,
+               linear-gradient(var(--line),var(--line)) border-box;
+    border:1px solid transparent;
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    box-shadow:0 10px 40px -12px rgba(15,23,42,.12);
+    transition:transform .5s var(--ease),box-shadow .5s var(--ease),background .5s var(--ease);
+  }
+  .card:hover{
+    transform:translateY(-4px);
+    background:linear-gradient(rgba(255,255,255,.9),rgba(255,255,255,.9)) padding-box,var(--brand) border-box;
+    box-shadow:0 0 0 1px rgba(16,185,129,.08),0 12px 40px -12px rgba(16,185,129,.35);
+  }
+
+  /* ================= 按鈕 ================= */
+  .btn{
+    display:inline-flex;align-items:center;gap:.6rem;
+    padding:.85rem 1.6rem;border-radius:999px;font-weight:500;letter-spacing:.06em;color:#0f172a;
+    background:linear-gradient(rgba(255,255,255,.75),rgba(255,255,255,.75)) padding-box,var(--brand) border-box;
+    border:1.5px solid transparent;
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    transition:all .45s var(--ease);
+  }
+  .btn:hover{
+    background:linear-gradient(#ecfdf5,#ecfdf5) padding-box,var(--brand) border-box;
+    box-shadow:0 10px 30px -10px rgba(16,185,129,.45);
+  }
+  .btn .arrow{transition:transform .45s var(--ease)}
+  .btn:hover .arrow{transform:translateX(4px)}
+  /* 主要 CTA：實心漸層 */
+  .btn-solid{color:#fff;background:var(--brand) padding-box,var(--brand) border-box;box-shadow:0 10px 30px -12px rgba(6,182,212,.55)}
+  .btn-solid:hover{background:var(--brand) padding-box,var(--brand) border-box;filter:brightness(1.05);box-shadow:0 14px 36px -10px rgba(16,185,129,.6)}
+
+  /* ================= 背景：網格、光暈、浮動節點 ================= */
+  .grid-bg{
+    background-image:linear-gradient(rgba(15,23,42,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.04) 1px,transparent 1px);
+    background-size:48px 48px;
+    -webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,#000 30%,transparent 80%);
+            mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,#000 30%,transparent 80%);
+  }
+  .glow{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none}
+  .glow-a{width:520px;height:520px;background:rgba(16,185,129,.12);top:-120px;left:-120px;animation:driftA 26s ease-in-out infinite}
+  .glow-b{width:460px;height:460px;background:rgba(14,165,233,.10);top:20%;right:-140px;animation:driftB 22s ease-in-out infinite}
+  .glow-c{width:420px;height:420px;background:rgba(129,140,248,.08);bottom:-160px;left:30%;animation:driftA 30s ease-in-out infinite reverse}
+  @keyframes driftA{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,40px)}}
+  @keyframes driftB{0%,100%{transform:translate(0,0)}50%{transform:translate(-50px,50px)}}
+  .node{position:absolute;width:6px;height:6px;border-radius:50%;background:#10b981;opacity:.35;box-shadow:0 0 12px 3px rgba(16,185,129,.25);animation:float 7s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+  /* 資料流線條 */
+  .flow path{stroke-dasharray:6 14;animation:flow 14s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-400}}
+
+  /* ================= 打字機游標 ================= */
+  .caret{display:inline-block;width:2px;height:.95em;background:#10b981;margin-left:4px;vertical-align:-.08em;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+
+  /* ================= 進場動畫 ================= */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ================= 導覽列 ================= */
+  #nav{transition:background .4s,box-shadow .4s,border-color .4s;border-bottom:1px solid transparent}
+  #nav.scrolled{background:rgba(255,255,255,.85);border-color:var(--line);box-shadow:0 6px 30px -18px rgba(15,23,42,.25)}
+  .nav-link{position:relative;color:#475569;transition:color .3s}
+  .nav-link:hover,.nav-link.active{color:#0f172a}
+  .nav-link::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--brand);transform:scaleX(0);transition:transform .4s var(--ease)}
+  .nav-link.active::after{transform:scaleX(1)}
+
+  /* ================= 圖片框 ================= */
+  .photo{overflow:hidden;border-radius:1.5rem;position:relative;background:#f1f5f9}
+  .photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+  .card:hover .photo img,.photo:hover img{transform:scale(1.04)}
+  .tag-note{position:absolute;left:12px;top:12px;font-size:11px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.75);backdrop-filter:blur(8px);color:#0f172a;border:1px solid rgba(255,255,255,.6)}
+
+  /* 開價卡：慢速旋轉的漸層光暈 */
+  .price-ring{position:relative;isolation:isolate}
+  .price-ring::before{content:"";position:absolute;inset:-2px;border-radius:2rem;z-index:-1;
+    background:conic-gradient(from var(--a,0deg),#10b981,#06b6d4,#818cf8,#10b981);opacity:.35;filter:blur(18px);animation:spin 12s linear infinite}
+  @property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+  @keyframes spin{to{--a:360deg}}
+
+  /* 燈箱 */
+  #lightbox{transition:opacity .35s}
+  #lightbox.hidden-lb{opacity:0;pointer-events:none}
+
+  /* 往下捲動指示 */
+  .scroll-dot{animation:scrollDot 2s var(--ease) infinite}
+  @keyframes scrollDot{0%{transform:translateY(0);opacity:0}30%{opacity:1}100%{transform:translateY(14px);opacity:0}}
+
+  /* 尊重「減少動態」設定 */
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+    #particles{display:none}
+  }
+</style>
+</head>
+
+<body>
+
+<!-- ============ 全站背景：粒子 canvas（固定在最底層） ============ -->
+<canvas id="particles" class="fixed inset-0 w-full h-full pointer-events-none -z-10" aria-hidden="true"></canvas>
+
+<!-- ======================= 導覽列 ======================= -->
+<header id="nav" class="fixed top-0 inset-x-0 z-50">
+  <nav class="max-w-7xl mx-auto px-5 lg:px-8 h-[72px] flex items-center justify-between" aria-label="主要導覽">
+    <!-- Logo -->
+    <a href="#home" class="flex flex-col leading-tight">
+      <span class="text-[17px] font-medium tracking-wider">西門露台三房</span>
+      <span class="text-[11px] tracking-[.25em] text-ink-soft">有富正旺 8F</span>
+    </a>
+    <!-- 桌機選單 -->
+    <ul class="hidden lg:flex items-center gap-8 text-[15px]">
+      <li><a class="nav-link" href="#home">首頁</a></li>
+      <li><a class="nav-link" href="#film">影片</a></li>
+      <li><a class="nav-link" href="#terrace">大露台</a></li>
+      <li><a class="nav-link" href="#spaces">空間</a></li>
+      <li><a class="nav-link" href="#location">生活圈</a></li>
+      <li><a class="nav-link" href="#facts">物件資料</a></li>
+      <li><a class="nav-link" href="#price">開價</a></li>
+    </ul>
+    <div class="flex items-center gap-3">
+      <!-- 漢堡按鈕（手機） -->
+      <button id="menuBtn" class="lg:hidden w-11 h-11 rounded-full glass flex items-center justify-center" aria-label="開啟選單" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"><path id="menuIcon" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+  <!-- 手機全螢幕玻璃選單 -->
+  <div id="mobileMenu" class="lg:hidden fixed inset-0 top-[72px] glass !bg-white/90 hidden">
+    <ul class="flex flex-col items-center gap-7 pt-14 text-xl font-light">
+      <li><a class="m-link" href="#home">首頁</a></li>
+      <li><a class="m-link" href="#film">影片</a></li>
+      <li><a class="m-link" href="#terrace">大露台</a></li>
+      <li><a class="m-link" href="#spaces">空間</a></li>
+      <li><a class="m-link" href="#location">生活圈</a></li>
+      <li><a class="m-link" href="#facts">物件資料</a></li>
+      <li><a class="m-link" href="#price">開價</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<!-- ======================= 1. 首頁 Hero ======================= -->
+<section id="home" class="relative min-h-screen pt-[72px] overflow-hidden" style="background:linear-gradient(160deg,#ffffff 0%,#f0f9ff 55%,#ecfdf5 100%)">
+  <!-- 背景層：網格、光暈、資料流、浮動節點 -->
+  <div class="absolute inset-0 grid-bg" aria-hidden="true"></div>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <svg class="flow absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1440 900">
+    <defs><linearGradient id="fl" x1="0" x2="1"><stop offset="0" stop-color="#10b981" stop-opacity="0"/><stop offset=".5" stop-color="#06b6d4" stop-opacity=".5"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></linearGradient></defs>
+    <path d="M-50 720 C 400 600, 700 820, 1500 520" stroke="url(#fl)" stroke-width="1" fill="none" opacity=".35"/>
+    <path d="M-50 380 C 300 260, 900 480, 1500 200" stroke="url(#fl)" stroke-width="1" fill="none" opacity=".25" style="animation-duration:20s"/>
+  </svg>
+  <span class="node" style="top:22%;left:8%" aria-hidden="true"></span>
+  <span class="node" style="top:70%;left:46%;animation-delay:-2s" aria-hidden="true"></span>
+  <span class="node" style="top:16%;right:12%;animation-delay:-4s" aria-hidden="true"></span>
+
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-[1.05fr_1fr] gap-12 lg:gap-16 items-center min-h-[calc(100vh-72px)] py-14">
+    <!-- 左：文字 -->
+    <div>
+      <p class="eyebrow reveal">Taipei · Ximen · Terrace Residence</p>
+      <h1 class="mt-7 text-[2.1rem] sm:text-5xl lg:text-[3.4rem] font-light leading-[1.35] tracking-wide min-h-[2.8em] reveal" aria-live="polite">
+        <span id="typed"></span><span class="caret" aria-hidden="true"></span>
+      </h1>
+      <p class="mt-6 text-ink-soft text-[15px] sm:text-base tracking-wide reveal">
+        西門有富正旺 8F｜三房兩廳兩衛｜主建物 21.28 坪＋大露台
+      </p>
+      <div class="mt-7 inline-flex items-center gap-3 glass rounded-full pl-2 pr-5 py-2 reveal">
+        <span class="rounded-full px-3 py-1 text-xs text-white" style="background:var(--brand)">開價</span>
+        <span class="text-lg font-bold tracking-wide">3,640 萬</span>
+        <span class="text-sm text-ink-soft">含 B4 坡道平面車位</span>
+      </div>
+      <div class="mt-9 flex flex-wrap gap-4 reveal">
+        <a href="#film" class="btn">看 60 秒影片 <span class="arrow">▷</span></a>
+      </div>
+    </div>
+    <!-- 右：露台大圖 -->
+    <div class="relative reveal">
+      <div class="photo aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5] glass p-2">
+        <img src="img/hero.jpg" alt="有富正旺 8F 大露台實景，人工草皮與綠色盆栽" class="rounded-[1.1rem]" width="1000" height="750">
+      </div>
+      <div class="absolute -bottom-5 -left-3 sm:left-auto sm:-right-4 glass rounded-2xl px-5 py-4 text-sm">
+        <span class="mr-1">🌿</span>西門市中心少見的戶外空間
+      </div>
+    </div>
+  </div>
+
+  <!-- 往下捲動提示 -->
+  <a href="#film" class="absolute bottom-6 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-2 text-[11px] tracking-[.3em] text-ink-soft" aria-label="往下捲動">
+    <span class="w-[22px] h-[36px] rounded-full border border-slate-300 flex justify-center pt-2"><span class="scroll-dot w-1 h-1.5 rounded-full bg-mint"></span></span>
+    SCROLL
+  </a>
+</section>
+
+<!-- ======================= 2. 60 秒影片 ======================= -->
+<section id="film" class="relative py-24 lg:py-32 bg-mist overflow-hidden">
+  <div class="glow glow-c" aria-hidden="true"></div>
+  <div class="relative max-w-6xl mx-auto px-5 lg:px-8 grid lg:grid-cols-[380px_1fr] gap-12 lg:gap-20 items-center">
+    <!-- 手機外框 -->
+    <div class="reveal mx-auto w-full max-w-[340px]">
+      <div class="card !rounded-[2.4rem] p-3">
+        <video class="w-full aspect-[9/16] rounded-[1.9rem] bg-black object-cover" src="film.mp4" poster="img/fam-terrace.jpg" controls playsinline preload="metadata" aria-label="西門露台三房 60 秒全家福廣告影片"></video>
+      </div>
+    </div>
+    <!-- 說明 -->
+    <div>
+      <p class="eyebrow reveal">The Film</p>
+      <h2 class="h-section mt-5 text-3xl sm:text-4xl lg:text-5xl reveal">一家人的週末，<br class="sm:hidden">從露台開始</h2>
+      <p class="mt-7 text-ink-soft leading-8 reveal">早晨在露台澆花、午後在落地窗邊讀繪本、買菜回家、傍晚散步到西門町。60 秒看完這個家的一天。</p>
+      <ul class="mt-8 grid sm:grid-cols-2 gap-4">
+        <li class="card p-5 reveal"><p class="text-mint text-sm font-medium">00:04</p><p class="mt-1">推開門，迎面一片戶外</p></li>
+        <li class="card p-5 reveal"><p class="text-mint text-sm font-medium">00:17</p><p class="mt-1">大片落地窗邊讀繪本</p></li>
+        <li class="card p-5 reveal"><p class="text-mint text-sm font-medium">00:31</p><p class="mt-1">買菜回家，大廳迎接我們</p></li>
+        <li class="card p-5 reveal"><p class="text-mint text-sm font-medium">00:34</p><p class="mt-1">散步到西門町生活圈</p></li>
+      </ul>
+      <p class="mt-6 text-xs text-ink-soft reveal">影片中人物為 AI 生成之情境示意，空間皆為實景照片。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 3. 大露台 ======================= -->
+<section id="terrace" class="relative py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-2xl">
+      <p class="eyebrow reveal">The Terrace</p>
+      <h2 class="h-section mt-5 text-3xl sm:text-4xl lg:text-5xl reveal">推開門，<span class="underline-brand">迎面一片戶外</span></h2>
+      <p class="mt-7 text-ink-soft leading-8 reveal">在西門，要找到一片屬於日常的戶外空間並不容易。種點花草、曬曬太陽、讓孩子在草皮上玩，從室內走出去就是露台。</p>
+    </div>
+
+    <!-- 左大右小雙圖 -->
+    <div class="mt-14 grid md:grid-cols-[1.6fr_1fr] gap-5">
+      <figure class="photo aspect-[4/3] reveal"><img src="img/terrace.jpg" alt="露台實景，人工草皮與盆栽沿牆排列" loading="lazy"></figure>
+      <div class="grid gap-5">
+        <figure class="photo aspect-[4/3] md:aspect-auto reveal"><img src="img/terrace-side.jpg" alt="室內側邊走道，一側就連著露台" loading="lazy"></figure>
+        <figure class="photo aspect-[4/3] md:aspect-auto reveal"><img src="img/bedroom-window.jpg" alt="房間落地窗外即是露台綠意" loading="lazy"></figure>
+      </div>
+    </div>
+
+    <!-- 三張玻璃小卡 -->
+    <div class="mt-8 grid sm:grid-cols-3 gap-5">
+      <div class="card p-6 reveal"><div class="text-2xl">🌿</div><h3 class="mt-3 font-medium">綠意露台</h3><p class="mt-1 text-sm text-ink-soft">種點花草・曬曬太陽</p></div>
+      <div class="card p-6 reveal"><div class="text-2xl">🚪</div><h3 class="mt-3 font-medium">室內外相連</h3><p class="mt-1 text-sm text-ink-soft">從室內走出去就是露台</p></div>
+      <div class="card p-6 reveal"><div class="text-2xl">👨‍👩‍👧</div><h3 class="mt-3 font-medium">孩子玩耍</h3><p class="mt-1 text-sm text-ink-soft">在窗邊就看得到</p></div>
+    </div>
+    <p class="mt-6 text-xs text-ink-soft reveal">※ 露台權利與使用範圍依相關文件確認。</p>
+  </div>
+</section>
+
+<!-- ======================= 4. 空間畫廊 ======================= -->
+<section id="spaces" class="relative py-24 lg:py-32 bg-mist">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <p class="eyebrow reveal">The Spaces</p>
+    <h2 class="h-section mt-5 text-3xl sm:text-4xl lg:text-5xl reveal">三房兩廳兩衛，一家三口剛剛好</h2>
+    <p class="mt-5 text-ink-soft reveal">點擊照片可放大瀏覽。</p>
+
+    <!-- 畫廊：資料由下方 JS 的 GALLERY 陣列產生，要換照片改那裡就好 -->
+    <div id="gallery" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- ======================= 5. 一家人的日常 ======================= -->
+<section id="story" class="relative py-24 lg:py-32 overflow-hidden">
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+    <p class="eyebrow reveal">A Weekend at Home</p>
+    <h2 class="h-section mt-5 text-3xl sm:text-4xl lg:text-5xl reveal">給一家人的日常</h2>
+
+    <!-- 時間軸：桌機四欄，手機橫向滑動 -->
+    <ol class="mt-14 flex lg:grid lg:grid-cols-4 gap-6 overflow-x-auto snap-x pb-4 -mx-5 px-5 lg:mx-0 lg:px-0">
+      <li class="card overflow-hidden snap-start shrink-0 w-[78%] sm:w-[46%] lg:w-auto reveal">
+        <div class="photo !rounded-none aspect-[4/3]"><img src="img/fam-terrace.jpg" style="object-position:50% 65%" alt="一家三口在露台澆花的情境示意" loading="lazy"><span class="tag-note">人物為情境示意，空間為實景照片</span></div>
+        <div class="p-6"><p class="text-mint text-sm font-medium tracking-widest">01｜週末早晨</p><p class="mt-2 leading-7">女兒拿起澆水壺，幫植物喝水。</p></div>
+      </li>
+      <li class="card overflow-hidden snap-start shrink-0 w-[78%] sm:w-[46%] lg:w-auto reveal">
+        <div class="photo !rounded-none aspect-[4/3]"><img src="img/fam-window-v12.jpg" style="object-position:50% 65%" alt="母女在落地窗邊讀繪本的情境示意" loading="lazy"><span class="tag-note">人物為情境示意，空間為實景照片</span></div>
+        <div class="p-6"><p class="text-mint text-sm font-medium tracking-widest">02｜午後</p><p class="mt-2 leading-7">臥室的大片落地窗邊，陪她讀一本繪本。</p></div>
+      </li>
+      <li class="card overflow-hidden snap-start shrink-0 w-[78%] sm:w-[46%] lg:w-auto reveal">
+        <div class="photo !rounded-none aspect-[4/3]"><img src="img/fam-lobby.jpg" style="object-position:50% 65%" alt="一家人走過社區大廳的情境示意" loading="lazy"><span class="tag-note">人物為情境示意，空間為實景照片</span></div>
+        <div class="p-6"><p class="text-mint text-sm font-medium tracking-widest">03｜傍晚</p><p class="mt-2 leading-7">買菜回家，社區大廳迎接我們。</p></div>
+      </li>
+      <li class="card overflow-hidden snap-start shrink-0 w-[78%] sm:w-[46%] lg:w-auto reveal">
+        <div class="photo !rounded-none aspect-[4/3]"><img src="img/fam-street.jpg" style="object-position:50% 65%" alt="一家人在西門町街頭散步的情境示意" loading="lazy"><span class="tag-note">人物為情境示意，空間為實景照片</span></div>
+        <div class="p-6"><p class="text-mint text-sm font-medium tracking-widest">04｜散步</p><p class="mt-2 leading-7">走到西門町，國賓大戲院、誠品生活西門店都在生活圈。</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================= 6. 生活圈 ======================= -->
+<section id="location" class="relative py-24 lg:py-32 bg-mist overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <p class="eyebrow reveal">Neighborhood</p>
+    <h2 class="h-section mt-5 text-3xl sm:text-4xl lg:text-5xl reveal">西門町生活圈</h2>
+
+    <div class="mt-14 grid lg:grid-cols-[1.25fr_1fr] gap-8 items-stretch">
+      <figure class="photo aspect-[4/3] lg:aspect-auto lg:min-h-[480px] reveal"><img src="img/street.jpg" alt="西門町街景實景" loading="lazy"></figure>
+
+      <div class="relative card p-7 sm:p-9 reveal">
+        <!-- 背景資料流虛線，把各點串起來（示意，不是地圖） -->
+        <svg class="flow absolute left-[46px] sm:left-[54px] top-14 bottom-14 w-2 h-[calc(100%-7rem)]" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 4 100">
+          <path d="M2 0 V100" stroke="#10b981" stroke-width="1" vector-effect="non-scaling-stroke" opacity=".45" fill="none"/>
+        </svg>
+        <ul class="relative space-y-8">
+          <li class="flex gap-5 items-start">
+            <span class="shrink-0 w-10 h-10 rounded-full glass flex items-center justify-center" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M8 21l2-4M16 21l-2-4M5 11h14"/></svg></span>
+            <div><p class="font-medium">西門捷運站</p><p class="text-sm text-ink-soft mt-1">約 600 公尺（距離依 591 刊登資料）</p></div>
+          </li>
+          <li class="flex gap-5 items-start">
+            <span class="shrink-0 w-10 h-10 rounded-full glass flex items-center justify-center" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></span>
+            <div><p class="font-medium">國賓大戲院</p><p class="text-sm text-ink-soft mt-1">生活圈內</p></div>
+          </li>
+          <li class="flex gap-5 items-start">
+            <span class="shrink-0 w-10 h-10 rounded-full glass flex items-center justify-center" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h11"/></svg></span>
+            <div><p class="font-medium">誠品生活西門店</p><p class="text-sm text-ink-soft mt-1">生活圈內</p></div>
+          </li>
+          <li class="flex gap-5 items-start">
+            <span class="shrink-0 w-10 h-10 rounded-full glass flex items-center justify-center" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5"><path d="M3 10l9-6 9 6M5 9v11h14V9M10 20v-5h4v5"/></svg></span>
+            <div><p class="font-medium">西門國小</p><p class="text-sm text-ink-soft mt-1">周邊生活機能</p></div>
+          </li>
+        </ul>
+        <div class="mt-8 photo aspect-[16/7]"><img src="img/school.jpg" alt="西門國小校門實景" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 7. 物件資料 ======================= -->
+<section id="facts" class="relative py-24 lg:py-32">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8">
+    <p class="eyebrow reveal">The Facts</p>
+    <h2 class="h-section mt-5 text-3xl sm:text-4xl lg:text-5xl reveal">物件資料</h2>
+
+    <!-- data-count：捲到這裡時數字從 0 跳到目標值 -->
+    <div class="mt-14 grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+      <div class="card p-6 sm:p-8 reveal"><p class="text-sm text-ink-soft">格局</p><p class="mt-3 text-2xl sm:text-3xl font-bold text-mint-deep"><span data-count="3">0</span><small class="text-base font-medium text-ink"> 房 </small><span data-count="2">0</span><small class="text-base font-medium text-ink"> 廳 </small><span data-count="2">0</span><small class="text-base font-medium text-ink"> 衛</small></p></div>
+      <div class="card p-6 sm:p-8 reveal"><p class="text-sm text-ink-soft">主建物</p><p class="mt-3 text-2xl sm:text-3xl font-bold text-mint-deep"><span data-count="21.28" data-dec="2">0</span><small class="text-base font-medium text-ink"> 坪</small></p></div>
+      <div class="card p-6 sm:p-8 reveal"><p class="text-sm text-ink-soft">樓層</p><p class="mt-3 text-2xl sm:text-3xl font-bold text-mint-deep"><span data-count="8">0</span><small class="text-base font-medium text-ink"> F</small></p></div>
+      <div class="card p-6 sm:p-8 reveal"><p class="text-sm text-ink-soft">車位</p><p class="mt-3 text-xl sm:text-2xl font-bold text-mint-deep">B4 坡道平面</p><p class="text-xs text-ink-soft mt-1">含在開價內</p></div>
+      <div class="card p-6 sm:p-8 reveal"><p class="text-sm text-ink-soft">戶外空間</p><p class="mt-3 text-xl sm:text-2xl font-bold text-mint-deep">大露台</p></div>
+      <div class="card p-6 sm:p-8 reveal"><p class="text-sm text-ink-soft">捷運</p><p class="mt-3 text-2xl sm:text-3xl font-bold text-mint-deep"><small class="text-base font-medium text-ink">約 </small><span data-count="600">0</span><small class="text-base font-medium text-ink"> 公尺</small></p><p class="text-xs text-ink-soft mt-1">西門站</p></div>
+    </div>
+
+    <div class="mt-8 grid md:grid-cols-2 gap-5 items-center">
+      <figure class="photo aspect-[16/9] reveal"><img src="img/parking.jpg" alt="B4 停車場公共區域實景" loading="lazy"></figure>
+      <ul class="text-sm text-ink-soft space-y-2 leading-7 reveal">
+        <li>※ 停車場為公共區域實景，實際車格請現場確認。</li>
+        <li>※ 露台權利與使用範圍依相關文件確認。</li>
+        <li>※ 完整刊登資料：<a class="text-mint-deep underline underline-offset-4 break-all" href="https://sale.591.com.tw/home/house/detail/2/21210889.html" target="_blank" rel="noopener">591 物件頁面</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 8. 開價 ======================= -->
+<section id="price" class="relative py-24 lg:py-32 bg-mist overflow-hidden">
+  <div class="glow glow-a" aria-hidden="true" style="left:auto;right:-160px;top:-60px"></div>
+  <div class="relative max-w-3xl mx-auto px-5 lg:px-8 text-center">
+    <div class="price-ring reveal">
+      <div class="glass rounded-[2rem] px-6 py-14 sm:px-14 sm:py-20 !bg-white/80">
+        <p class="eyebrow justify-center">Asking Price</p>
+        <p class="mt-8 font-bold tracking-tight leading-none"><span class="text-[5rem] sm:text-[8rem]">3,640</span><span class="text-3xl sm:text-4xl ml-2">萬</span></p>
+        <p class="mt-6 text-lg text-ink-soft tracking-wide">含 B4 坡道平面車位</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ======================= 頁尾 ======================= -->
+<footer class="border-t border-slate-200/70 bg-mist">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-12 grid md:grid-cols-[1fr_2fr] gap-8 text-sm">
+    <div>
+      <p class="font-medium tracking-wider">西門有富正旺 8F｜露台三房</p>
+      <p class="mt-2 text-ink-soft">© 2026　西門露台三房</p>
+    </div>
+    <ul class="text-xs text-ink-soft leading-6 space-y-1">
+      <li>影片與網站中的人物為 AI 生成之情境示意，非真實住戶；房屋空間皆為實景照片。</li>
+      <li>露台權利與使用範圍依相關文件確認。</li>
+      <li>實際車格請現場確認；捷運距離依 591 刊登資料。</li>
+      <li>本網站資訊以實際產權文件與契約為準。</li>
+    </ul>
+  </div>
+</footer>
+
+<!-- ======================= 燈箱 ======================= -->
+<div id="lightbox" class="hidden-lb fixed inset-0 z-[60] bg-slate-900/80 backdrop-blur-md flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="照片瀏覽">
+  <button id="lbClose" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/90 text-ink text-xl" aria-label="關閉">✕</button>
+  <button id="lbPrev" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/90 text-ink text-xl" aria-label="上一張">‹</button>
+  <figure class="max-w-5xl w-full">
+    <img id="lbImg" class="w-full max-h-[78vh] object-contain rounded-2xl" alt="">
+    <figcaption id="lbCap" class="mt-4 text-center text-white/90 tracking-wide"></figcaption>
+  </figure>
+  <button id="lbNext" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/90 text-ink text-xl" aria-label="下一張">›</button>
+</div>
+
+<script>
+/* ==========================================================
+   1. 畫廊資料（換照片、改標題只要改這裡）
+   ========================================================== */
+const GALLERY = [
+  { src:'img/bedroom-window.jpg', title:'大片落地窗', desc:'房間採光明亮，窗外就是露台綠意' },
+  { src:'img/living.jpg',         title:'客廳',       desc:'落地窗連著戶外，三房兩廳兩衛' },
+  { src:'img/entry.jpg',          title:'玄關與收納', desc:'入口整面收納牆' },
+  { src:'img/bedroom.jpg',        title:'臥室',       desc:'窗邊臥榻，看得到露台' },
+  { src:'img/room.jpg',           title:'房間',       desc:'方正好規劃' },
+  { src:'img/kitchen.jpg',        title:'一字型廚房', desc:'動線簡潔，好整理' },
+  { src:'img/bath.jpg',           title:'衛浴',       desc:'玻璃淋浴隔間' },
+  { src:'img/bath2.jpg',          title:'第二套衛浴', desc:'兩套衛浴，早上不用排隊' },
+  { src:'img/lobby.jpg',          title:'社區大廳',   desc:'大廳實景，雙電梯' },
+];
+
+const gallery = document.getElementById('gallery');
+GALLERY.forEach((g, i) => {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'card text-left overflow-hidden reveal';
+  btn.setAttribute('aria-label', `放大檢視：${g.title}`);
+  btn.innerHTML = `
+    <div class="photo !rounded-none aspect-[4/3]"><img src="${g.src}" alt="${g.title}實景照片" loading="lazy"></div>
+    <div class="p-6"><h3 class="font-medium text-lg">${g.title}</h3><p class="mt-1 text-sm text-ink-soft">${g.desc}</p></div>`;
+  btn.addEventListener('click', () => openLB(i));
+  gallery.appendChild(btn);
+});
+
+/* ==========================================================
+   2. 燈箱：左右切換、ESC 關閉
+   ========================================================== */
+const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+let lbIndex = 0, lastFocus = null;
+function showLB(i){
+  lbIndex = (i + GALLERY.length) % GALLERY.length;
+  lbImg.src = GALLERY[lbIndex].src; lbImg.alt = GALLERY[lbIndex].title;
+  lbCap.textContent = `${GALLERY[lbIndex].title}｜${GALLERY[lbIndex].desc}`;
+}
+function openLB(i){ lastFocus = document.activeElement; showLB(i); lb.classList.remove('hidden-lb'); document.body.style.overflow='hidden'; document.getElementById('lbClose').focus(); }
+function closeLB(){ lb.classList.add('hidden-lb'); document.body.style.overflow=''; lastFocus && lastFocus.focus(); }
+document.getElementById('lbClose').onclick = closeLB;
+document.getElementById('lbPrev').onclick = () => showLB(lbIndex - 1);
+document.getElementById('lbNext').onclick = () => showLB(lbIndex + 1);
+lb.addEventListener('click', e => { if (e.target === lb) closeLB(); });
+document.addEventListener('keydown', e => {
+  if (lb.classList.contains('hidden-lb')) return;
+  if (e.key === 'Escape') closeLB();
+  if (e.key === 'ArrowLeft') showLB(lbIndex - 1);
+  if (e.key === 'ArrowRight') showLB(lbIndex + 1);
+});
+
+/* ==========================================================
+   3. 首頁打字機效果（三句輪播）
+   ========================================================== */
+const LINES = ['在西門，家裡也有一片大露台。','週末早晨，陪孩子在露台澆花。','三房兩廳兩衛，給一家人的日常。'];
+const typed = document.getElementById('typed');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduceMotion) { typed.textContent = LINES[0]; }
+else (async function typeLoop(){
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  let n = 0;
+  for(;;){
+    const s = [...LINES[n]];
+    for (let i = 1; i <= s.length; i++){ typed.textContent = s.slice(0,i).join(''); await wait(90); }
+    await wait(2000);
+    for (let i = s.length; i >= 0; i--){ typed.textContent = s.slice(0,i).join(''); await wait(40); }
+    await wait(350);
+    n = (n + 1) % LINES.length;
+  }
+})();
+
+/* ==========================================================
+   4. 進場動畫（同一組依序延遲 80ms）＋ 數字跳動
+   ========================================================== */
+document.querySelectorAll('.grid, ul, ol').forEach(group => {
+  [...group.children].filter(c => c.classList.contains('reveal')).forEach((c, i) => c.style.transitionDelay = `${i * 80}ms`);
+});
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => { if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+}, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+const counters = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if (!en.isIntersecting) return;
+    const el = en.target, to = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), t0 = performance.now(), dur = 1400;
+    const tick = now => {
+      const p = Math.min(1, (now - t0) / dur), v = to * (1 - Math.pow(1 - p, 3));
+      el.textContent = v.toFixed(dec);
+      if (p < 1) requestAnimationFrame(tick); else el.textContent = to.toFixed(dec);
+    };
+    reduceMotion ? el.textContent = to.toFixed(dec) : requestAnimationFrame(tick);
+    counters.unobserve(el);
+  });
+}, { threshold: .6 });
+document.querySelectorAll('[data-count]').forEach(el => counters.observe(el));
+
+/* ==========================================================
+   5. 導覽列：捲動變色、目前區塊標示、手機選單
+   ========================================================== */
+const nav = document.getElementById('nav');
+addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 20), { passive: true });
+
+const links = [...document.querySelectorAll('.nav-link')];
+const spy = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if (en.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+  });
+}, { rootMargin: '-45% 0px -50% 0px' });
+['home','film','terrace','spaces','location','facts','price'].forEach(id => spy.observe(document.getElementById(id)));
+
+const menuBtn = document.getElementById('menuBtn'), mobileMenu = document.getElementById('mobileMenu'), menuIcon = document.getElementById('menuIcon');
+function setMenu(open){
+  mobileMenu.classList.toggle('hidden', !open);
+  menuBtn.setAttribute('aria-expanded', open);
+  menuBtn.setAttribute('aria-label', open ? '關閉選單' : '開啟選單');
+  menuIcon.setAttribute('d', open ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16');
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+menuBtn.onclick = () => setMenu(mobileMenu.classList.contains('hidden'));
+document.querySelectorAll('.m-link').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+/* ==========================================================
+   7. 背景粒子連線（原生 canvas，淡藍色，滑鼠輕微吸引）
+   ========================================================== */
+(function particles(){
+  if (reduceMotion) return;
+  const cv = document.getElementById('particles'), ctx = cv.getContext('2d');
+  let W, H, pts = [], mouse = { x: -999, y: -999 }, running = true;
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  function resize(){
+    W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+    const n = W < 768 ? 30 : 60;
+    pts = Array.from({ length: n }, () => ({ x: Math.random()*W, y: Math.random()*H, vx: (Math.random()-.5)*.25, vy: (Math.random()-.5)*.25 }));
+  }
+  function frame(){
+    if (!running) return;
+    ctx.clearRect(0,0,W,H);
+    for (const p of pts){
+      const dx = mouse.x - p.x, dy = mouse.y - p.y, d = Math.hypot(dx,dy);
+      if (d < 160){ p.vx += dx/d*.008; p.vy += dy/d*.008; }
+      p.vx *= .99; p.vy *= .99;
+      p.vx += (Math.random()-.5)*.01; p.vy += (Math.random()-.5)*.01;
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < 0 || p.x > W) p.vx *= -1;
+      if (p.y < 0 || p.y > H) p.vy *= -1;
+      ctx.fillStyle = 'rgba(14,165,233,.35)'; ctx.beginPath(); ctx.arc(p.x,p.y,1.6,0,6.283); ctx.fill();
+    }
+    for (let i = 0; i < pts.length; i++) for (let j = i+1; j < pts.length; j++){
+      const a = pts[i], b = pts[j], d = Math.hypot(a.x-b.x, a.y-b.y);
+      if (d < 120){ ctx.strokeStyle = `rgba(14,165,233,${.15*(1-d/120)})`; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke(); }
+    }
+    requestAnimationFrame(frame);
+  }
+  addEventListener('resize', resize);
+  addEventListener('mousemove', e => { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
+  // 分頁不在前景時暫停
+  document.addEventListener('visibilitychange', () => { running = !document.hidden; if (running) requestAnimationFrame(frame); });
+  resize(); requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
